@@ -10,6 +10,7 @@ on:
     paths:
       - 'src/ad/**'
       - 'telemetry-schema/**'
+      - 'test/weaver-live-check/**'
       - '.github/workflows/weaver-live-check.yml'
 
 permissions:
@@ -37,15 +38,17 @@ jobs:
           # Reuse the Dependabot-tracked weaver pin from the telemetry-docs Dockerfile
           WEAVER_IMAGE=$(grep -oP '(?<=^FROM )\S*otel/weaver\S*' src/telemetry-docs/Dockerfile)
 
-          # Run live check in report-only mode against recorded OTLP fixtures
-          # This is informational and will not block the build
-          # v0.28.0: uses --format=ansi, --fail-on=none, --input-source=file
+          # Run live check in report-only mode against recorded OTLP fixtures.
+          # This is informational and will not block the build: advisories are
+          # reported for reviewer awareness, distinguishing intentional
+          # telemetry changes from regressions.
           docker run --rm \
             --mount "type=bind,source=${GITHUB_WORKSPACE_PATH}/telemetry-schema,target=/home/weaver/source,readonly" \
+            --mount "type=bind,source=${GITHUB_WORKSPACE_PATH}/test/weaver-live-check,target=/input,readonly" \
             "${WEAVER_IMAGE}" \
             registry live-check \
             --format=ansi \
             --fail-on=none \
-            --input-source=file \
+            --input-source=/input/ad-weaver-samples.json \
             --input-format=json \
             -r source || true

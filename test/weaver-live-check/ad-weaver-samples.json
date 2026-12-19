@@ -1,0 +1,1684 @@
+[
+  {
+    "resource": {
+      "attributes": [
+        {
+          "name": "container.id",
+          "value": "8102cac1a0d0a8b618aada2f4c31b0339c120ea3ec38806ee54f13491a881c87"
+        },
+        {
+          "name": "host.arch",
+          "value": "amd64"
+        },
+        {
+          "name": "host.name",
+          "value": "8102cac1a0d0"
+        },
+        {
+          "name": "os.description",
+          "value": "Linux 6.18.58.1-microsoft-standard-WSL2"
+        },
+        {
+          "name": "os.type",
+          "value": "linux"
+        },
+        {
+          "name": "os.version",
+          "value": "6.18.58.1-microsoft-standard-WSL2"
+        },
+        {
+          "name": "process.executable.path",
+          "value": "/opt/java/openjdk/bin/java"
+        },
+        {
+          "name": "process.pid",
+          "value": 1
+        },
+        {
+          "name": "process.runtime.description",
+          "value": "Eclipse Adoptium OpenJDK 64-Bit Server VM 24.0.2+12"
+        },
+        {
+          "name": "process.runtime.name",
+          "value": "OpenJDK Runtime Environment"
+        },
+        {
+          "name": "process.runtime.version",
+          "value": "24.0.2+12"
+        },
+        {
+          "name": "service.instance.id",
+          "value": "39a9a00e-ddc2-4ec9-9707-9d489b4ce0a4"
+        },
+        {
+          "name": "service.name",
+          "value": "ad"
+        },
+        {
+          "name": "service.namespace",
+          "value": "opentelemetry-demo"
+        },
+        {
+          "name": "service.version",
+          "value": "3.2.0"
+        },
+        {
+          "name": "telemetry.distro.name",
+          "value": "opentelemetry-javaagent"
+        },
+        {
+          "name": "telemetry.distro.version",
+          "value": "2.34.0"
+        },
+        {
+          "name": "telemetry.sdk.language",
+          "value": "java"
+        },
+        {
+          "name": "telemetry.sdk.name",
+          "value": "opentelemetry"
+        },
+        {
+          "name": "telemetry.sdk.version",
+          "value": "1.68.0"
+        }
+      ]
+    }
+  },
+  {
+    "instrumentation_scope": {
+      "name": "OpenFeature/dev.openfeature.contrib.providers.flagd",
+      "version": null,
+      "schema_url": null,
+      "attributes": [],
+      "dropped_attributes_count": 0
+    }
+  },
+  {
+    "span": {
+      "name": "resolve",
+      "kind": "client",
+      "attributes": [
+        {
+          "name": "feature_flag.key",
+          "value": "adHighCpu"
+        },
+        {
+          "name": "feature_flag.provider_name",
+          "value": "flagd"
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "b53d0615f18f2a709cd22cae00ba48be",
+      "span_id": "9a1ee6d70fa742e6",
+      "parent_span_id": "91863890e3866654",
+      "start_time": "2026-12-19T15:42:51.994279Z",
+      "end_time": "2026-12-19T15:42:52.375603Z"
+    }
+  },
+  {
+    "span": {
+      "name": "resolve",
+      "kind": "client",
+      "attributes": [
+        {
+          "name": "feature_flag.key",
+          "value": "adHighCpu"
+        },
+        {
+          "name": "feature_flag.provider_name",
+          "value": "flagd"
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "b2de5ada8af1548665f154db49b2fa52",
+      "span_id": "0df9e845b1c2f82b",
+      "parent_span_id": "71f45c82f64c381a",
+      "start_time": "2026-12-19T15:42:52.353841Z",
+      "end_time": "2026-12-19T15:42:52.394203Z"
+    }
+  },
+  {
+    "instrumentation_scope": {
+      "name": "io.opentelemetry.grpc-1.6",
+      "version": "2.34.0-alpha",
+      "schema_url": "https://opentelemetry.io/schemas/1.37.0",
+      "attributes": [],
+      "dropped_attributes_count": 0
+    }
+  },
+  {
+    "span": {
+      "name": "flagd.evaluation.v2.Service/ResolveBoolean",
+      "kind": "client",
+      "attributes": [
+        {
+          "name": "rpc.system",
+          "value": "grpc"
+        },
+        {
+          "name": "rpc.method",
+          "value": "ResolveBoolean"
+        },
+        {
+          "name": "rpc.service",
+          "value": "flagd.evaluation.v2.Service"
+        },
+        {
+          "name": "server.port",
+          "value": 8013
+        },
+        {
+          "name": "server.address",
+          "value": "flagd"
+        },
+        {
+          "name": "network.type",
+          "value": "ipv4"
+        },
+        {
+          "name": "network.peer.port",
+          "value": 8013
+        },
+        {
+          "name": "rpc.grpc.status_code",
+          "value": 0
+        },
+        {
+          "name": "network.peer.address",
+          "value": "172.19.0.15"
+        }
+      ],
+      "span_events": [
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "SENT"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:52.037019Z"
+        },
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "RECEIVED"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:52.212082Z"
+        }
+      ],
+      "span_links": [],
+      "trace_id": "b53d0615f18f2a709cd22cae00ba48be",
+      "span_id": "330e84694b29bde7",
+      "parent_span_id": "9a1ee6d70fa742e6",
+      "start_time": "2026-12-19T15:42:52.013503Z",
+      "end_time": "2026-12-19T15:42:52.335226Z"
+    }
+  },
+  {
+    "span": {
+      "name": "flagd.evaluation.v2.Service/ResolveBoolean",
+      "kind": "client",
+      "attributes": [
+        {
+          "name": "rpc.system",
+          "value": "grpc"
+        },
+        {
+          "name": "rpc.method",
+          "value": "ResolveBoolean"
+        },
+        {
+          "name": "rpc.service",
+          "value": "flagd.evaluation.v2.Service"
+        },
+        {
+          "name": "server.port",
+          "value": 8013
+        },
+        {
+          "name": "server.address",
+          "value": "flagd"
+        },
+        {
+          "name": "network.type",
+          "value": "ipv4"
+        },
+        {
+          "name": "network.peer.port",
+          "value": 8013
+        },
+        {
+          "name": "rpc.grpc.status_code",
+          "value": 0
+        },
+        {
+          "name": "network.peer.address",
+          "value": "172.19.0.15"
+        }
+      ],
+      "span_events": [
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "SENT"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:52.362067Z"
+        },
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "RECEIVED"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:52.392599Z"
+        }
+      ],
+      "span_links": [],
+      "trace_id": "b2de5ada8af1548665f154db49b2fa52",
+      "span_id": "e8346fa524015909",
+      "parent_span_id": "0df9e845b1c2f82b",
+      "start_time": "2026-12-19T15:42:52.360440Z",
+      "end_time": "2026-12-19T15:42:52.393982Z"
+    }
+  },
+  {
+    "resource": {
+      "attributes": [
+        {
+          "name": "container.id",
+          "value": "8102cac1a0d0a8b618aada2f4c31b0339c120ea3ec38806ee54f13491a881c87"
+        },
+        {
+          "name": "host.arch",
+          "value": "amd64"
+        },
+        {
+          "name": "host.name",
+          "value": "8102cac1a0d0"
+        },
+        {
+          "name": "os.description",
+          "value": "Linux 6.18.58.1-microsoft-standard-WSL2"
+        },
+        {
+          "name": "os.type",
+          "value": "linux"
+        },
+        {
+          "name": "os.version",
+          "value": "6.18.58.1-microsoft-standard-WSL2"
+        },
+        {
+          "name": "process.executable.path",
+          "value": "/opt/java/openjdk/bin/java"
+        },
+        {
+          "name": "process.pid",
+          "value": 1
+        },
+        {
+          "name": "process.runtime.description",
+          "value": "Eclipse Adoptium OpenJDK 64-Bit Server VM 24.0.2+12"
+        },
+        {
+          "name": "process.runtime.name",
+          "value": "OpenJDK Runtime Environment"
+        },
+        {
+          "name": "process.runtime.version",
+          "value": "24.0.2+12"
+        },
+        {
+          "name": "service.instance.id",
+          "value": "39a9a00e-ddc2-4ec9-9707-9d489b4ce0a4"
+        },
+        {
+          "name": "service.name",
+          "value": "ad"
+        },
+        {
+          "name": "service.namespace",
+          "value": "opentelemetry-demo"
+        },
+        {
+          "name": "service.version",
+          "value": "3.2.0"
+        },
+        {
+          "name": "telemetry.distro.name",
+          "value": "opentelemetry-javaagent"
+        },
+        {
+          "name": "telemetry.distro.version",
+          "value": "2.34.0"
+        },
+        {
+          "name": "telemetry.sdk.language",
+          "value": "java"
+        },
+        {
+          "name": "telemetry.sdk.name",
+          "value": "opentelemetry"
+        },
+        {
+          "name": "telemetry.sdk.version",
+          "value": "1.68.0"
+        }
+      ]
+    }
+  },
+  {
+    "instrumentation_scope": {
+      "name": "io.opentelemetry.opentelemetry-instrumentation-annotations-1.16",
+      "version": "2.34.0-alpha",
+      "schema_url": null,
+      "attributes": [],
+      "dropped_attributes_count": 0
+    }
+  },
+  {
+    "span": {
+      "name": "getAdsByCategory",
+      "kind": "internal",
+      "attributes": [
+        {
+          "name": "code.function",
+          "value": "getAdsByCategory"
+        },
+        {
+          "name": "demo.ad.category",
+          "value": "shoes"
+        },
+        {
+          "name": "code.namespace",
+          "value": "oteldemo.AdService"
+        },
+        {
+          "name": "demo.ad.count",
+          "value": 0
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "b53d0615f18f2a709cd22cae00ba48be",
+      "span_id": "bedaf85b8dd19fef",
+      "parent_span_id": "91863890e3866654",
+      "start_time": "2026-12-19T15:42:52.610655Z",
+      "end_time": "2026-12-19T15:42:52.643919Z"
+    }
+  },
+  {
+    "span": {
+      "name": "getAdsByCategory",
+      "kind": "internal",
+      "attributes": [
+        {
+          "name": "code.function",
+          "value": "getAdsByCategory"
+        },
+        {
+          "name": "demo.ad.category",
+          "value": "shoes"
+        },
+        {
+          "name": "code.namespace",
+          "value": "oteldemo.AdService"
+        },
+        {
+          "name": "demo.ad.count",
+          "value": 0
+        },
+        {
+          "name": "exemplar",
+          "value": "true"
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "b2de5ada8af1548665f154db49b2fa52",
+      "span_id": "e327bd544a9a741d",
+      "parent_span_id": "71f45c82f64c381a",
+      "start_time": "2026-12-19T15:42:52.609156Z",
+      "end_time": "2026-12-19T15:42:52.866709Z"
+    }
+  },
+  {
+    "instrumentation_scope": {
+      "name": "OpenFeature/dev.openfeature.contrib.providers.flagd",
+      "version": null,
+      "schema_url": null,
+      "attributes": [],
+      "dropped_attributes_count": 0
+    }
+  },
+  {
+    "span": {
+      "name": "resolve",
+      "kind": "client",
+      "attributes": [
+        {
+          "name": "feature_flag.key",
+          "value": "adFailure"
+        },
+        {
+          "name": "feature_flag.provider_name",
+          "value": "flagd"
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "b53d0615f18f2a709cd22cae00ba48be",
+      "span_id": "c419bfd9501d2795",
+      "parent_span_id": "91863890e3866654",
+      "start_time": "2026-12-19T15:42:52.915798Z",
+      "end_time": "2026-12-19T15:42:53.174621Z"
+    }
+  },
+  {
+    "span": {
+      "name": "resolve",
+      "kind": "client",
+      "attributes": [
+        {
+          "name": "feature_flag.key",
+          "value": "adFailure"
+        },
+        {
+          "name": "feature_flag.provider_name",
+          "value": "flagd"
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "b2de5ada8af1548665f154db49b2fa52",
+      "span_id": "348db084feabb136",
+      "parent_span_id": "71f45c82f64c381a",
+      "start_time": "2026-12-19T15:42:52.918018Z",
+      "end_time": "2026-12-19T15:42:53.180812Z"
+    }
+  },
+  {
+    "span": {
+      "name": "resolve",
+      "kind": "client",
+      "attributes": [
+        {
+          "name": "feature_flag.key",
+          "value": "adManualGc"
+        },
+        {
+          "name": "feature_flag.provider_name",
+          "value": "flagd"
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "b53d0615f18f2a709cd22cae00ba48be",
+      "span_id": "4eb06e63b84da71e",
+      "parent_span_id": "91863890e3866654",
+      "start_time": "2026-12-19T15:42:53.180711Z",
+      "end_time": "2026-12-19T15:42:53.223057Z"
+    }
+  },
+  {
+    "span": {
+      "name": "resolve",
+      "kind": "client",
+      "attributes": [
+        {
+          "name": "feature_flag.key",
+          "value": "adManualGc"
+        },
+        {
+          "name": "feature_flag.provider_name",
+          "value": "flagd"
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "b2de5ada8af1548665f154db49b2fa52",
+      "span_id": "50457d7b0a1eef1e",
+      "parent_span_id": "71f45c82f64c381a",
+      "start_time": "2026-12-19T15:42:53.181405Z",
+      "end_time": "2026-12-19T15:42:53.321450Z"
+    }
+  },
+  {
+    "instrumentation_scope": {
+      "name": "ad",
+      "version": null,
+      "schema_url": null,
+      "attributes": [],
+      "dropped_attributes_count": 0
+    }
+  },
+  {
+    "span": {
+      "name": "getRandomAds",
+      "kind": "internal",
+      "attributes": [
+        {
+          "name": "demo.ad.count",
+          "value": 2
+        },
+        {
+          "name": "exemplar",
+          "value": "true"
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "b53d0615f18f2a709cd22cae00ba48be",
+      "span_id": "4de80d85bf6307e1",
+      "parent_span_id": "91863890e3866654",
+      "start_time": "2026-12-19T15:42:52.652342Z",
+      "end_time": "2026-12-19T15:42:52.865231Z"
+    }
+  },
+  {
+    "span": {
+      "name": "getRandomAds",
+      "kind": "internal",
+      "attributes": [
+        {
+          "name": "demo.ad.count",
+          "value": 2
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "b2de5ada8af1548665f154db49b2fa52",
+      "span_id": "3d43b67112f990b2",
+      "parent_span_id": "71f45c82f64c381a",
+      "start_time": "2026-12-19T15:42:52.867042Z",
+      "end_time": "2026-12-19T15:42:52.867504Z"
+    }
+  },
+  {
+    "instrumentation_scope": {
+      "name": "io.opentelemetry.grpc-1.6",
+      "version": "2.34.0-alpha",
+      "schema_url": "https://opentelemetry.io/schemas/1.37.0",
+      "attributes": [],
+      "dropped_attributes_count": 0
+    }
+  },
+  {
+    "span": {
+      "name": "flagd.evaluation.v2.Service/ResolveBoolean",
+      "kind": "client",
+      "attributes": [
+        {
+          "name": "rpc.system",
+          "value": "grpc"
+        },
+        {
+          "name": "rpc.method",
+          "value": "ResolveBoolean"
+        },
+        {
+          "name": "rpc.service",
+          "value": "flagd.evaluation.v2.Service"
+        },
+        {
+          "name": "server.port",
+          "value": 8013
+        },
+        {
+          "name": "server.address",
+          "value": "flagd"
+        },
+        {
+          "name": "network.type",
+          "value": "ipv4"
+        },
+        {
+          "name": "network.peer.port",
+          "value": 8013
+        },
+        {
+          "name": "rpc.grpc.status_code",
+          "value": 0
+        },
+        {
+          "name": "network.peer.address",
+          "value": "172.19.0.15"
+        }
+      ],
+      "span_events": [
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "SENT"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:52.917518Z"
+        },
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "RECEIVED"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:53.165337Z"
+        }
+      ],
+      "span_links": [],
+      "trace_id": "b53d0615f18f2a709cd22cae00ba48be",
+      "span_id": "8782ea434b20dc75",
+      "parent_span_id": "c419bfd9501d2795",
+      "start_time": "2026-12-19T15:42:52.916067Z",
+      "end_time": "2026-12-19T15:42:53.174021Z"
+    }
+  },
+  {
+    "span": {
+      "name": "flagd.evaluation.v2.Service/ResolveBoolean",
+      "kind": "client",
+      "attributes": [
+        {
+          "name": "rpc.system",
+          "value": "grpc"
+        },
+        {
+          "name": "rpc.method",
+          "value": "ResolveBoolean"
+        },
+        {
+          "name": "rpc.service",
+          "value": "flagd.evaluation.v2.Service"
+        },
+        {
+          "name": "server.port",
+          "value": 8013
+        },
+        {
+          "name": "server.address",
+          "value": "flagd"
+        },
+        {
+          "name": "network.type",
+          "value": "ipv4"
+        },
+        {
+          "name": "network.peer.port",
+          "value": 8013
+        },
+        {
+          "name": "rpc.grpc.status_code",
+          "value": 0
+        },
+        {
+          "name": "network.peer.address",
+          "value": "172.19.0.15"
+        }
+      ],
+      "span_events": [
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "SENT"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:52.922982Z"
+        },
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "RECEIVED"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:53.180017Z"
+        }
+      ],
+      "span_links": [],
+      "trace_id": "b2de5ada8af1548665f154db49b2fa52",
+      "span_id": "271b2ab366fcddc0",
+      "parent_span_id": "348db084feabb136",
+      "start_time": "2026-12-19T15:42:52.918250Z",
+      "end_time": "2026-12-19T15:42:53.180671Z"
+    }
+  },
+  {
+    "span": {
+      "name": "flagd.evaluation.v2.Service/ResolveBoolean",
+      "kind": "client",
+      "attributes": [
+        {
+          "name": "rpc.system",
+          "value": "grpc"
+        },
+        {
+          "name": "rpc.method",
+          "value": "ResolveBoolean"
+        },
+        {
+          "name": "rpc.service",
+          "value": "flagd.evaluation.v2.Service"
+        },
+        {
+          "name": "server.port",
+          "value": 8013
+        },
+        {
+          "name": "server.address",
+          "value": "flagd"
+        },
+        {
+          "name": "network.type",
+          "value": "ipv4"
+        },
+        {
+          "name": "network.peer.port",
+          "value": 8013
+        },
+        {
+          "name": "rpc.grpc.status_code",
+          "value": 0
+        },
+        {
+          "name": "network.peer.address",
+          "value": "172.19.0.15"
+        }
+      ],
+      "span_events": [
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "SENT"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:53.182254Z"
+        },
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "RECEIVED"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:53.221951Z"
+        }
+      ],
+      "span_links": [],
+      "trace_id": "b53d0615f18f2a709cd22cae00ba48be",
+      "span_id": "96e81529e37dcac0",
+      "parent_span_id": "4eb06e63b84da71e",
+      "start_time": "2026-12-19T15:42:53.181005Z",
+      "end_time": "2026-12-19T15:42:53.222820Z"
+    }
+  },
+  {
+    "span": {
+      "name": "flagd.evaluation.v2.Service/ResolveBoolean",
+      "kind": "client",
+      "attributes": [
+        {
+          "name": "rpc.system",
+          "value": "grpc"
+        },
+        {
+          "name": "rpc.method",
+          "value": "ResolveBoolean"
+        },
+        {
+          "name": "rpc.service",
+          "value": "flagd.evaluation.v2.Service"
+        },
+        {
+          "name": "server.port",
+          "value": 8013
+        },
+        {
+          "name": "server.address",
+          "value": "flagd"
+        },
+        {
+          "name": "network.type",
+          "value": "ipv4"
+        },
+        {
+          "name": "network.peer.port",
+          "value": 8013
+        },
+        {
+          "name": "rpc.grpc.status_code",
+          "value": 0
+        },
+        {
+          "name": "network.peer.address",
+          "value": "172.19.0.15"
+        }
+      ],
+      "span_events": [
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "SENT"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:53.183398Z"
+        },
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "RECEIVED"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:53.320638Z"
+        }
+      ],
+      "span_links": [],
+      "trace_id": "b2de5ada8af1548665f154db49b2fa52",
+      "span_id": "c0264e8e6ac6f898",
+      "parent_span_id": "50457d7b0a1eef1e",
+      "start_time": "2026-12-19T15:42:53.181531Z",
+      "end_time": "2026-12-19T15:42:53.321311Z"
+    }
+  },
+  {
+    "span": {
+      "name": "oteldemo.AdService/GetAds",
+      "kind": "server",
+      "attributes": [
+        {
+          "name": "rpc.system",
+          "value": "grpc"
+        },
+        {
+          "name": "rpc.method",
+          "value": "GetAds"
+        },
+        {
+          "name": "rpc.service",
+          "value": "oteldemo.AdService"
+        },
+        {
+          "name": "server.port",
+          "value": 9555
+        },
+        {
+          "name": "server.address",
+          "value": "ad-fixture"
+        },
+        {
+          "name": "demo.ad.context_keys",
+          "value": "[shoes]"
+        },
+        {
+          "name": "demo.ad.context_keys.count",
+          "value": 1
+        },
+        {
+          "name": "demo.ad.count",
+          "value": 2
+        },
+        {
+          "name": "demo.ad.request_type",
+          "value": "TARGETED"
+        },
+        {
+          "name": "demo.ad.response_type",
+          "value": "RANDOM"
+        },
+        {
+          "name": "network.type",
+          "value": "ipv4"
+        },
+        {
+          "name": "network.peer.port",
+          "value": 42274
+        },
+        {
+          "name": "rpc.grpc.status_code",
+          "value": 0
+        },
+        {
+          "name": "network.peer.address",
+          "value": "172.19.0.31"
+        }
+      ],
+      "span_events": [
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "RECEIVED"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:52.352285Z"
+        },
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "SENT"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:53.413193Z"
+        }
+      ],
+      "span_links": [],
+      "trace_id": "b2de5ada8af1548665f154db49b2fa52",
+      "span_id": "71f45c82f64c381a",
+      "start_time": "2026-12-19T15:42:52.349038Z",
+      "end_time": "2026-12-19T15:42:53.475168Z"
+    }
+  },
+  {
+    "span": {
+      "name": "oteldemo.AdService/GetAds",
+      "kind": "server",
+      "attributes": [
+        {
+          "name": "rpc.system",
+          "value": "grpc"
+        },
+        {
+          "name": "rpc.method",
+          "value": "GetAds"
+        },
+        {
+          "name": "rpc.service",
+          "value": "oteldemo.AdService"
+        },
+        {
+          "name": "server.port",
+          "value": 9555
+        },
+        {
+          "name": "server.address",
+          "value": "ad-fixture"
+        },
+        {
+          "name": "demo.ad.context_keys",
+          "value": "[shoes]"
+        },
+        {
+          "name": "demo.ad.context_keys.count",
+          "value": 1
+        },
+        {
+          "name": "demo.ad.count",
+          "value": 2
+        },
+        {
+          "name": "demo.ad.request_type",
+          "value": "TARGETED"
+        },
+        {
+          "name": "demo.ad.response_type",
+          "value": "RANDOM"
+        },
+        {
+          "name": "network.type",
+          "value": "ipv4"
+        },
+        {
+          "name": "network.peer.port",
+          "value": 41620
+        },
+        {
+          "name": "rpc.grpc.status_code",
+          "value": 0
+        },
+        {
+          "name": "network.peer.address",
+          "value": "172.19.0.30"
+        }
+      ],
+      "span_events": [
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "RECEIVED"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:51.567022Z"
+        },
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "SENT"
+            }
+          ],
+          "timestamp": "2026-12-19T15:42:53.420792Z"
+        }
+      ],
+      "span_links": [],
+      "trace_id": "b53d0615f18f2a709cd22cae00ba48be",
+      "span_id": "91863890e3866654",
+      "start_time": "2026-12-19T15:42:51.454048Z",
+      "end_time": "2026-12-19T15:42:53.475979Z"
+    }
+  },
+  {
+    "resource": {
+      "attributes": [
+        {
+          "name": "container.id",
+          "value": "8102cac1a0d0a8b618aada2f4c31b0339c120ea3ec38806ee54f13491a881c87"
+        },
+        {
+          "name": "host.arch",
+          "value": "amd64"
+        },
+        {
+          "name": "host.name",
+          "value": "8102cac1a0d0"
+        },
+        {
+          "name": "os.description",
+          "value": "Linux 6.18.58.1-microsoft-standard-WSL2"
+        },
+        {
+          "name": "os.type",
+          "value": "linux"
+        },
+        {
+          "name": "os.version",
+          "value": "6.18.58.1-microsoft-standard-WSL2"
+        },
+        {
+          "name": "process.executable.path",
+          "value": "/opt/java/openjdk/bin/java"
+        },
+        {
+          "name": "process.pid",
+          "value": 1
+        },
+        {
+          "name": "process.runtime.description",
+          "value": "Eclipse Adoptium OpenJDK 64-Bit Server VM 24.0.2+12"
+        },
+        {
+          "name": "process.runtime.name",
+          "value": "OpenJDK Runtime Environment"
+        },
+        {
+          "name": "process.runtime.version",
+          "value": "24.0.2+12"
+        },
+        {
+          "name": "service.instance.id",
+          "value": "39a9a00e-ddc2-4ec9-9707-9d489b4ce0a4"
+        },
+        {
+          "name": "service.name",
+          "value": "ad"
+        },
+        {
+          "name": "service.namespace",
+          "value": "opentelemetry-demo"
+        },
+        {
+          "name": "service.version",
+          "value": "3.2.0"
+        },
+        {
+          "name": "telemetry.distro.name",
+          "value": "opentelemetry-javaagent"
+        },
+        {
+          "name": "telemetry.distro.version",
+          "value": "2.34.0"
+        },
+        {
+          "name": "telemetry.sdk.language",
+          "value": "java"
+        },
+        {
+          "name": "telemetry.sdk.name",
+          "value": "opentelemetry"
+        },
+        {
+          "name": "telemetry.sdk.version",
+          "value": "1.68.0"
+        }
+      ]
+    }
+  },
+  {
+    "instrumentation_scope": {
+      "name": "io.opentelemetry.opentelemetry-instrumentation-annotations-1.16",
+      "version": "2.34.0-alpha",
+      "schema_url": null,
+      "attributes": [],
+      "dropped_attributes_count": 0
+    }
+  },
+  {
+    "span": {
+      "name": "getAdsByCategory",
+      "kind": "internal",
+      "attributes": [
+        {
+          "name": "code.function",
+          "value": "getAdsByCategory"
+        },
+        {
+          "name": "demo.ad.category",
+          "value": "electronics"
+        },
+        {
+          "name": "code.namespace",
+          "value": "oteldemo.AdService"
+        },
+        {
+          "name": "demo.ad.count",
+          "value": 0
+        },
+        {
+          "name": "exemplar",
+          "value": "true"
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "a1c542c2d7ad25526ea8be7a0ca52bde",
+      "span_id": "f1d45a5a9fcb1cab",
+      "parent_span_id": "087adbaec4c9504e",
+      "start_time": "2026-12-19T15:43:58.719716Z",
+      "end_time": "2026-12-19T15:43:58.720089Z"
+    }
+  },
+  {
+    "instrumentation_scope": {
+      "name": "ad",
+      "version": null,
+      "schema_url": null,
+      "attributes": [],
+      "dropped_attributes_count": 0
+    }
+  },
+  {
+    "span": {
+      "name": "getRandomAds",
+      "kind": "internal",
+      "attributes": [
+        {
+          "name": "demo.ad.count",
+          "value": 2
+        },
+        {
+          "name": "exemplar",
+          "value": "true"
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "a1c542c2d7ad25526ea8be7a0ca52bde",
+      "span_id": "9695f574129366c4",
+      "parent_span_id": "087adbaec4c9504e",
+      "start_time": "2026-12-19T15:43:58.720194Z",
+      "end_time": "2026-12-19T15:43:58.720342Z"
+    }
+  },
+  {
+    "instrumentation_scope": {
+      "name": "io.opentelemetry.grpc-1.6",
+      "version": "2.34.0-alpha",
+      "schema_url": "https://opentelemetry.io/schemas/1.37.0",
+      "attributes": [],
+      "dropped_attributes_count": 0
+    }
+  },
+  {
+    "span": {
+      "name": "oteldemo.AdService/GetAds",
+      "kind": "server",
+      "attributes": [
+        {
+          "name": "rpc.system",
+          "value": "grpc"
+        },
+        {
+          "name": "rpc.method",
+          "value": "GetAds"
+        },
+        {
+          "name": "rpc.service",
+          "value": "oteldemo.AdService"
+        },
+        {
+          "name": "server.port",
+          "value": 9555
+        },
+        {
+          "name": "server.address",
+          "value": "ad-fixture"
+        },
+        {
+          "name": "demo.ad.context_keys",
+          "value": "[electronics]"
+        },
+        {
+          "name": "demo.ad.context_keys.count",
+          "value": 1
+        },
+        {
+          "name": "demo.ad.count",
+          "value": 2
+        },
+        {
+          "name": "demo.ad.request_type",
+          "value": "TARGETED"
+        },
+        {
+          "name": "demo.ad.response_type",
+          "value": "RANDOM"
+        },
+        {
+          "name": "network.type",
+          "value": "ipv4"
+        },
+        {
+          "name": "network.peer.port",
+          "value": 49516
+        },
+        {
+          "name": "rpc.grpc.status_code",
+          "value": 0
+        },
+        {
+          "name": "network.peer.address",
+          "value": "172.19.0.10"
+        }
+      ],
+      "span_events": [
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "RECEIVED"
+            }
+          ],
+          "timestamp": "2026-12-19T15:43:58.628024Z"
+        },
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "SENT"
+            }
+          ],
+          "timestamp": "2026-12-19T15:43:58.769438Z"
+        }
+      ],
+      "span_links": [],
+      "trace_id": "a1c542c2d7ad25526ea8be7a0ca52bde",
+      "span_id": "087adbaec4c9504e",
+      "start_time": "2026-12-19T15:43:58.626346Z",
+      "end_time": "2026-12-19T15:43:58.771952Z"
+    }
+  },
+  {
+    "resource": {
+      "attributes": [
+        {
+          "name": "container.id",
+          "value": "8102cac1a0d0a8b618aada2f4c31b0339c120ea3ec38806ee54f13491a881c87"
+        },
+        {
+          "name": "host.arch",
+          "value": "amd64"
+        },
+        {
+          "name": "host.name",
+          "value": "8102cac1a0d0"
+        },
+        {
+          "name": "os.description",
+          "value": "Linux 6.18.58.1-microsoft-standard-WSL2"
+        },
+        {
+          "name": "os.type",
+          "value": "linux"
+        },
+        {
+          "name": "os.version",
+          "value": "6.18.58.1-microsoft-standard-WSL2"
+        },
+        {
+          "name": "process.executable.path",
+          "value": "/opt/java/openjdk/bin/java"
+        },
+        {
+          "name": "process.pid",
+          "value": 1
+        },
+        {
+          "name": "process.runtime.description",
+          "value": "Eclipse Adoptium OpenJDK 64-Bit Server VM 24.0.2+12"
+        },
+        {
+          "name": "process.runtime.name",
+          "value": "OpenJDK Runtime Environment"
+        },
+        {
+          "name": "process.runtime.version",
+          "value": "24.0.2+12"
+        },
+        {
+          "name": "service.instance.id",
+          "value": "39a9a00e-ddc2-4ec9-9707-9d489b4ce0a4"
+        },
+        {
+          "name": "service.name",
+          "value": "ad"
+        },
+        {
+          "name": "service.namespace",
+          "value": "opentelemetry-demo"
+        },
+        {
+          "name": "service.version",
+          "value": "3.2.0"
+        },
+        {
+          "name": "telemetry.distro.name",
+          "value": "opentelemetry-javaagent"
+        },
+        {
+          "name": "telemetry.distro.version",
+          "value": "2.34.0"
+        },
+        {
+          "name": "telemetry.sdk.language",
+          "value": "java"
+        },
+        {
+          "name": "telemetry.sdk.name",
+          "value": "opentelemetry"
+        },
+        {
+          "name": "telemetry.sdk.version",
+          "value": "1.68.0"
+        }
+      ]
+    }
+  },
+  {
+    "instrumentation_scope": {
+      "name": "io.opentelemetry.opentelemetry-instrumentation-annotations-1.16",
+      "version": "2.34.0-alpha",
+      "schema_url": null,
+      "attributes": [],
+      "dropped_attributes_count": 0
+    }
+  },
+  {
+    "span": {
+      "name": "getAdsByCategory",
+      "kind": "internal",
+      "attributes": [
+        {
+          "name": "code.function",
+          "value": "getAdsByCategory"
+        },
+        {
+          "name": "demo.ad.category",
+          "value": "electronics"
+        },
+        {
+          "name": "code.namespace",
+          "value": "oteldemo.AdService"
+        },
+        {
+          "name": "demo.ad.count",
+          "value": 0
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "4942a5f41c5ece9781db98353dba617e",
+      "span_id": "615a1cc1b8243f72",
+      "parent_span_id": "e3d14e17fe6af490",
+      "start_time": "2026-12-19T15:44:00.875101Z",
+      "end_time": "2026-12-19T15:44:00.875214Z"
+    }
+  },
+  {
+    "instrumentation_scope": {
+      "name": "ad",
+      "version": null,
+      "schema_url": null,
+      "attributes": [],
+      "dropped_attributes_count": 0
+    }
+  },
+  {
+    "span": {
+      "name": "getRandomAds",
+      "kind": "internal",
+      "attributes": [
+        {
+          "name": "demo.ad.count",
+          "value": 2
+        }
+      ],
+      "span_events": [],
+      "span_links": [],
+      "trace_id": "4942a5f41c5ece9781db98353dba617e",
+      "span_id": "ad4f1988354983f4",
+      "parent_span_id": "e3d14e17fe6af490",
+      "start_time": "2026-12-19T15:44:00.875335Z",
+      "end_time": "2026-12-19T15:44:00.875458Z"
+    }
+  },
+  {
+    "instrumentation_scope": {
+      "name": "io.opentelemetry.grpc-1.6",
+      "version": "2.34.0-alpha",
+      "schema_url": "https://opentelemetry.io/schemas/1.37.0",
+      "attributes": [],
+      "dropped_attributes_count": 0
+    }
+  },
+  {
+    "span": {
+      "name": "oteldemo.AdService/GetAds",
+      "kind": "server",
+      "attributes": [
+        {
+          "name": "rpc.system",
+          "value": "grpc"
+        },
+        {
+          "name": "rpc.method",
+          "value": "GetAds"
+        },
+        {
+          "name": "rpc.service",
+          "value": "oteldemo.AdService"
+        },
+        {
+          "name": "server.port",
+          "value": 9555
+        },
+        {
+          "name": "server.address",
+          "value": "ad-fixture"
+        },
+        {
+          "name": "demo.ad.context_keys",
+          "value": "[electronics]"
+        },
+        {
+          "name": "demo.ad.context_keys.count",
+          "value": 1
+        },
+        {
+          "name": "demo.ad.count",
+          "value": 2
+        },
+        {
+          "name": "demo.ad.request_type",
+          "value": "TARGETED"
+        },
+        {
+          "name": "demo.ad.response_type",
+          "value": "RANDOM"
+        },
+        {
+          "name": "network.type",
+          "value": "ipv4"
+        },
+        {
+          "name": "network.peer.port",
+          "value": 33928
+        },
+        {
+          "name": "rpc.grpc.status_code",
+          "value": 0
+        },
+        {
+          "name": "network.peer.address",
+          "value": "172.19.0.31"
+        }
+      ],
+      "span_events": [
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "RECEIVED"
+            }
+          ],
+          "timestamp": "2026-12-19T15:44:00.874388Z"
+        },
+        {
+          "name": "message",
+          "attributes": [
+            {
+              "name": "message.id",
+              "value": 1
+            },
+            {
+              "name": "message.type",
+              "value": "SENT"
+            }
+          ],
+          "timestamp": "2026-12-19T15:44:00.882840Z"
+        }
+      ],
+      "span_links": [],
+      "trace_id": "4942a5f41c5ece9781db98353dba617e",
+      "span_id": "e3d14e17fe6af490",
+      "start_time": "2026-12-19T15:44:00.873066Z",
+      "end_time": "2026-12-19T15:44:00.886159Z"
+    }
+  }
+]
