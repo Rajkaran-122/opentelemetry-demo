@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright The OpenTelemetry Authors
+# SPDX-License-Identifier: Apache-2.0
 """Convert an OTLP/HTTP JSON traces payload into Weaver live-check samples.
 
 Usage:

@@ -6,13 +6,13 @@ Recorded telemetry used by the `Weaver Live Check` workflow
 
 ## Files
 
-- `ad-otlp-traces.json` — raw OTLP/HTTP JSON trace export captured from the
+- `ad-otlp-traces.json` - raw OTLP/HTTP JSON trace export captured from the
   `ad` service (`service.name=ad`) while exercising `GetAds`, including the
   flagd `ResolveBoolean` client spans.
-- `ad-weaver-samples.json` — the same telemetry converted to the Weaver
+- `ad-weaver-samples.json` - the same telemetry converted to the Weaver
   live-check JSON sample format. This is the file the workflow feeds to
   `weaver registry live-check --input-source=... --input-format=json`.
-- `otlp_json_to_weaver_samples.py` — stdlib-only converter used to produce
+- `otlp_json_to_weaver_samples.py` - stdlib-only converter used to produce
   `ad-weaver-samples.json` from `ad-otlp-traces.json`.
 
 ## Regenerating the samples file
